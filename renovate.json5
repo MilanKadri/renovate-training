@@ -15,7 +15,7 @@
   "osvVulnerabilityAlerts": true,
   "vulnerabilityAlerts": {
     "enabled": true
-  }
+  },
   packageRules: [
     {
       // Maven-Updates kennzeichnen
