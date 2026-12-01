@@ -14,6 +14,7 @@
   prConcurrentLimit: 0,
   "osvVulnerabilityAlerts": true,
   "vulnerabilityAlerts": {
+    "automerge": true,
     "enabled": true
   },
   packageRules: [
